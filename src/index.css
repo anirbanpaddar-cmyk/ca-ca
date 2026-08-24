@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    font-family: 'Hind Siliguri', 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+  }
+}
+
+/* Custom aesthetic utility classes */
+.bg-royal-blue {
+  background-color: #2F2F8F;
+}
+.text-royal-blue {
+  color: #2F2F8F;
+}
+.border-royal-blue {
+  border-color: #2F2F8F;
+}
+
+.bg-deep-purple {
+  background-color: #6C44CC;
+}
+.text-deep-purple {
+  color: #6C44CC;
+}
+
+.bg-gold-accent {
+  background-color: #E8B735;
+}
+.text-gold-accent {
+  color: #E8B735;
+}
+.border-gold-accent {
+  border-color: #E8B735;
+}
+
+.bg-soft-cream {
+  background-color: #FAF8F3;
+}
+.bg-charcoal-dark {
+  background-color: #171524;
+}
+
+/* Subtle gold shimmer animation for luxury badges */
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #FDF0CD 0%, #E8B735 50%, #C9971D 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.royal-gradient {
+  background: linear-gradient(135deg, #2F2F8F 0%, #4B33A8 50%, #6C44CC 100%);
+}
+
+.royal-gradient-dark {
+  background: linear-gradient(135deg, #181738 0%, #24225A 60%, #3B2A7A 100%);
+}
+

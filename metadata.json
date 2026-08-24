@@ -1,0 +1,6 @@
+{
+  "name": "SwaadMahal - Bengali Catering & Event Service",
+  "description": "A premium Bengali-first catering and event service website for weddings, rice ceremonies, birthdays, and corporate celebrations in Kolkata and West Bengal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
